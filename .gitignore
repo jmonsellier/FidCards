@@ -26,3 +26,8 @@ brands/planche.html
 # macOS
 .DS_Store
 brands/missing/
+
+# Consignes des agents IA : locales, hors du dépôt public
+CLAUDE.md
+AGENTS.md
+.claude/
